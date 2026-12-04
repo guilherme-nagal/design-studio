@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title">
+  <title id="title">Estudo abstrato de sobreposição em uma grade</title>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#d9ded8"/>
+    </pattern>
+    <clipPath id="window"><rect x="440" y="88" width="400" height="274"/></clipPath>
+  </defs>
+  <rect width="960" height="450" fill="#eef1eb"/>
+  <rect x="40" y="40" width="880" height="370" fill="url(#grid)" stroke="#c5cec4"/>
+  <g fill="none" stroke="#245343" stroke-width="4">
+    <circle cx="268" cy="225" r="106"/>
+    <circle cx="268" cy="225" r="75"/>
+    <circle cx="268" cy="225" r="44"/>
+    <path d="M142 225H394M268 99V351"/>
+  </g>
+  <rect x="440" y="88" width="400" height="274" fill="#16392f"/>
+  <g clip-path="url(#window)">
+    <circle cx="612" cy="346" r="173" fill="#e5aa6d"/>
+    <circle cx="742" cy="184" r="126" fill="#8eb49c"/>
+    <path d="M440 284L840 118" stroke="#eef1eb" stroke-width="4"/>
+  </g>
+</svg>

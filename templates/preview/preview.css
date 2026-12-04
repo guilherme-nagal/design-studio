@@ -1,0 +1,30 @@
+:root {
+  --paper: #f8faf6;
+  --ink: #18332a;
+  --secondary: #3d5c50;
+  --link: #205d47;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem / 1.55 system-ui, sans-serif;
+}
+main {
+  max-width: 60rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 3rem);
+}
+h1, h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  line-height: 1.1;
+}
+h1 { font-size: clamp(2rem, 5vw, 3.75rem); margin: 0; }
+header p, figcaption { color: var(--secondary); }
+figure { margin: 2rem 0; }
+figcaption { margin-block-start: .5rem; }
+img { display: block; width: 100%; height: auto; }
+.small { max-width: 240px; margin-block-end: 1.5rem; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
