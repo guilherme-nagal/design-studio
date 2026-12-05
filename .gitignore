@@ -8,3 +8,20 @@ __pycache__/
 Thumbs.db
 .codex/
 .aws/
+
+# Dependências, caches e saídas locais
+node_modules/
+.cache/
+.npm/
+.ms-playwright/
+playwright-report/
+playwright/.cache/
+test-results/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+tmp/
+.tmp/
+*.tmp
+*.swp
+*~

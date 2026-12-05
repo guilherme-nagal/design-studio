@@ -1,0 +1,22 @@
+{
+  "name": "design-studio",
+  "version": "1.0.0",
+  "description": "Estúdio modular de design, branding, marketing e experiência do usuário para trabalhar com projetos independentes no Codex.",
+  "scripts": {
+    "test": "python3 tools/validate.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guilherme-nagal/design-studio.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/guilherme-nagal/design-studio/issues"
+  },
+  "homepage": "https://github.com/guilherme-nagal/design-studio#readme",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  },
+  "private": true
+}
