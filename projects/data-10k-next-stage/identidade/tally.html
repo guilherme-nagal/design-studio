@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista de espera · Data 10K Next Stage</title>
+<link rel="icon" href="svg/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="web.css">
+<script src="tally.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="form-cover" aria-hidden="true"></div>
+<main class="form-shell" id="conteudo">
+<a href="landing.html" aria-label="Voltar à Data 10K Next Stage"><img class="form-logo" src="png/tally-logo.png" alt="" width="64" height="64"></a>
+<div id="inscricao">
+<p class="kicker">Educação e mentoria em dados</p>
+<h1>Lista de espera</h1>
+<p>Receba informações sobre a proposta de mentoria e a abertura das inscrições.</p>
+<p class="demo-note" id="modo-demo">Simulação local. Use um e-mail fictício para testar o fluxo.</p>
+<noscript><p>Ative o JavaScript para testar os estados do formulário.</p></noscript>
+<form novalidate aria-describedby="modo-demo" autocomplete="off">
+<div class="field">
+<label for="email">E-mail (obrigatório)</label>
+<input type="email" id="email" name="email" required maxlength="254" aria-describedby="email-ajuda email-erro" placeholder="voce@example.com">
+<p class="hint" id="email-ajuda">Digite um endereço no formato nome@dominio.com.</p>
+<p class="error" id="email-erro" hidden></p>
+</div>
+<div class="field">
+<label for="momento">Seu momento de carreira (opcional)</label>
+<select id="momento" name="momento">
+<option value="">Selecione uma opção</option>
+<option value="estudo">Estou estudando</option>
+<option value="estagio">Estou em um estágio</option>
+<option value="junior">Atuo como profissional júnior</option>
+<option value="transicao">Estou em transição para dados</option>
+<option value="outro">Estou em outro momento</option>
+</select>
+</div>
+<div class="consent">
+<input type="checkbox" id="contato" name="contato" required aria-describedby="contato-erro">
+<label for="contato">Quero receber por e-mail novidades sobre a mentoria e as inscrições (obrigatório).</label>
+<p class="error" id="contato-erro" hidden></p>
+</div>
+<div><button class="button" type="submit" disabled>Entrar na lista de espera</button></div>
+</form>
+</div>
+<section class="confirm" id="confirmacao" tabindex="-1" aria-labelledby="confirmacao-titulo" hidden>
+<p class="kicker">Simulação concluída</p>
+<h2 id="confirmacao-titulo">Inscrição simulada.</h2>
+<p>Você concluiu as etapas da lista de espera. Os dados deste teste foram descartados.</p>
+<p><a href="landing.html">Voltar à página inicial</a></p>
+<button class="button" id="reiniciar" type="button">Testar outra inscrição</button>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="720"
+   height="450"
+   viewBox="0 0 720 450"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <title
+     id="title1">Data 10K Next Stage · grafismo-plano</title>
+  <rect
+     x="0"
+     y="0"
+     width="720"
+     height="450"
+     fill="#F6EEE6"
+     id="rect1" />
+  <path
+     d="M558.0 0H720V450H120Z"
+     fill="#F3B5B0"
+     id="path1" />
+</svg>

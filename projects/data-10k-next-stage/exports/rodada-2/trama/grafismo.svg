@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="800"
+   height="500"
+   viewBox="0 0 800 500"
+   version="1.1"
+   id="svg5"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs5" />
+  <title
+     id="title1">Data 10K Next Stage · Trama DN · grafismo</title>
+  <rect
+     x="0"
+     y="0"
+     width="800"
+     height="500"
+     fill="#172F2C"
+     id="rect1" />
+  <path
+     d="M-190 550L480.0 -40Q900 180.0 472.0 580"
+     fill="none"
+     stroke="#43635A"
+     stroke-width="4"
+     id="path1" />
+  <path
+     d="M-70 550L565.0 -40Q900 180.0 536.0 580"
+     fill="none"
+     stroke="#43635A"
+     stroke-width="4"
+     id="path2" />
+  <path
+     d="M50 550L650.0 -40Q900 180.0 600.0 580"
+     fill="none"
+     stroke="#43635A"
+     stroke-width="4"
+     id="path3" />
+  <path
+     d="M170 550L735.0 -40Q900 180.0 664.0 580"
+     fill="none"
+     stroke="#43635A"
+     stroke-width="4"
+     id="path4" />
+  <path
+     d="M290 550L820.0 -40Q900 180.0 728.0 580"
+     fill="none"
+     stroke="#43635A"
+     stroke-width="4"
+     id="path5" />
+</svg>

@@ -1,0 +1,38 @@
+#rodada-2{border-top:1px solid #d2d1c9;padding:65px 0;color:#24232b}
+.r2-intro{padding-bottom:28px}
+.r2-intro h2{font-size:clamp(2.3rem,6vw,5.4rem);line-height:.98;letter-spacing:-.065em;max-width:13ch;margin:.2em 0}
+.r2-intro nav,.top nav{flex-wrap:wrap}
+.r2-intro nav{display:flex;gap:10px 20px;margin:1.5rem 0}
+.r2-card{padding:40px 0;border-top:1px solid #d2d1c9}
+.r2-card h3,.r2-comparison h3{font-size:clamp(1.8rem,4vw,3.6rem);letter-spacing:-.05em;margin:0 0 18px}
+.r2-card h4{font-size:1.15rem;margin:24px 0 12px}
+.r2-lockup{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,1fr);align-items:center;justify-items:center;gap:13%;padding:8% 9%;background:var(--r2-ink)}
+.r2-lockup img,.r2-story img{display:block;width:100%;height:auto}
+.r2-story{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.r2-story .swatches{flex-wrap:wrap}
+.r2-story>img{max-height:220px;object-fit:cover}
+.r2-proofs,.r2-apps,.r2-assets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.r2-proof{padding:16px;display:grid;justify-items:center;align-items:end;gap:12px;font-size:.85rem}
+.r2-proof img{width:min(100%,360px);display:block}
+.r2-claro{background:var(--r2-paper);color:var(--r2-ink)}
+.r2-escuro{background:var(--r2-ink);color:var(--r2-paper)}
+.r2-preto{background:#fff;color:#000}
+.r2-branco{background:#171717;color:#fff}
+.r2-apps{grid-template-columns:1fr 1.3fr 2fr;align-items:start}
+.r2-linkedin,.r2-tally{grid-column:1/-1}
+.r2-avatar img{max-width:220px;border-radius:50%}
+.r2-landing img{border:1px solid #d2d1c9}
+.r2-assets{padding-left:20px;font-size:.9rem}
+.r2-table{overflow-x:auto}
+.r2-table table{min-width:780px}
+.r2-table th:first-child{width:19%}
+#rodada-2 a:focus-visible,.r2-table:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:670px){
+#rodada-2{padding:36px 0}
+.r2-story,.r2-assets{grid-template-columns:1fr;gap:0}
+.r2-story>img{margin:12px 0}
+.r2-apps{grid-template-columns:1fr 1.7fr}
+.r2-landing{grid-column:1/-1}
+.r2-proof{padding:8px}
+.r2-table table{min-width:695px}
+}

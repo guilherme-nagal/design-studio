@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="400"
+   height="400"
+   viewBox="0 0 400 400"
+   version="1.1"
+   id="svg2"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <title
+     id="title1">Data 10K Next Stage · Estratos · avatar</title>
+  <rect
+     x="0"
+     y="0"
+     width="400"
+     height="400"
+     fill="#25251D"
+     id="rect1" />
+  <g
+     transform="translate(94 94) scale(2.12)"
+     id="g2">
+    <path
+       fill="#F7F0DB"
+       d="M7 77L63 63L94 70V82L63 78L7 92ZM7 55L63 43L94 48V61L63 57L7 69Z"
+       id="path1" />
+    <path
+       fill="#EBC36D"
+       d="M7 33L63 10L94 19V39L63 32L7 45Z"
+       id="path2" />
+  </g>
+</svg>

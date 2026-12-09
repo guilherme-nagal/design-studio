@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="800"
+   height="500"
+   viewBox="0 0 800 500"
+   version="1.1"
+   id="svg11"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs11" />
+  <title
+     id="title1">Data 10K Next Stage · Margem ativa · grafismo</title>
+  <rect
+     x="0"
+     y="0"
+     width="800"
+     height="500"
+     fill="#172B47"
+     id="rect1" />
+  <rect
+     x="0"
+     y="51"
+     width="800"
+     height="2"
+     fill="#496282"
+     id="rect2" />
+  <rect
+     x="0"
+     y="102"
+     width="800"
+     height="2"
+     fill="#496282"
+     id="rect3" />
+  <rect
+     x="0"
+     y="153"
+     width="800"
+     height="2"
+     fill="#496282"
+     id="rect4" />
+  <rect
+     x="0"
+     y="204"
+     width="800"
+     height="2"
+     fill="#496282"
+     id="rect5" />
+  <rect
+     x="0"
+     y="255"
+     width="800"
+     height="2"
+     fill="#496282"
+     id="rect6" />
+  <rect
+     x="0"
+     y="306"
+     width="800"
+     height="2"
+     fill="#496282"
+     id="rect7" />
+  <rect
+     x="0"
+     y="357"
+     width="800"
+     height="2"
+     fill="#496282"
+     id="rect8" />
+  <rect
+     x="0"
+     y="408"
+     width="800"
+     height="2"
+     fill="#496282"
+     id="rect9" />
+  <rect
+     x="0"
+     y="459"
+     width="800"
+     height="2"
+     fill="#496282"
+     id="rect10" />
+  <rect
+     x="552.0"
+     y="0"
+     width="2"
+     height="500"
+     fill="#FFC7A5"
+     id="rect11" />
+  <path
+     d="M568.0 230.0h80l31 -39h110"
+     fill="none"
+     stroke="#FFC7A5"
+     stroke-width="3"
+     id="path11" />
+</svg>

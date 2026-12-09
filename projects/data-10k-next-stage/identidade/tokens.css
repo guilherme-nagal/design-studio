@@ -1,0 +1,17 @@
+:root {
+  --tinta: #24202A;
+  --papel: #F6EEE6;
+  --rosa: #F3B5B0;
+  --ameixa: #694F65;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s6: 24px;
+  --s8: 32px;
+  --s12: 48px;
+  --s16: 64px;
+  --s24: 96px;
+  --display: Sora, system-ui, sans-serif;
+  --body: Inter, system-ui, sans-serif;
+}
